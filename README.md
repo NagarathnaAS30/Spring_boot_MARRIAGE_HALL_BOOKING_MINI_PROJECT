@@ -3,5 +3,4 @@
 
 
 
-![Uploading Screenshot 2026-12-01 175237.png…]()
-
+<img width="100%" alt="Shubh Vivah Dashboard" src="screenshots/dashboard.webp" />
